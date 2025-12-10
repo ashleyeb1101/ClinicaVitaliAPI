@@ -1,0 +1,12 @@
+[
+  {
+    "Id": "6d18f4ac-239d-4607-88e1-57aa19f67d2b",
+    "IdPaciente": null,
+    "IdMedico": null,
+    "Fecha": "0001-01-01T00:00:00",
+    "Hora": null,
+    "Especialidad": null,
+    "Estado": null,
+    "Motivo": null
+  }
+]

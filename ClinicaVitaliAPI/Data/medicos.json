@@ -1,0 +1,13 @@
+[
+  {
+    "Id": "959aee64-7849-47dc-91e1-a2031ce34fe5",
+    "Nombre": "Dra. Mariana L\u00F3pez",
+    "Cedula": "567890",
+    "Especialidad": "Medicina General",
+    "Telefono": "70112233",
+    "Correo": "mariana@example.com",
+    "AniosExperiencia": 5,
+    "Estado": "Activo",
+    "FechaIngreso": "2025-12-09T14:34:24.0566292-06:00"
+  }
+]

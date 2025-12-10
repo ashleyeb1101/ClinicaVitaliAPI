@@ -1,0 +1,294 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\DIMAS\\OneDrive\\Documentos\\analisis y dise\u00F1o de archivos\\ClinicaVitaliAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D3B14A1F-432B-4E93-A62C-425C4BA233D1}|ClinicaVitaliAPI\\ClinicaVitaliAPI.csproj|c:\\users\\dimas\\onedrive\\documentos\\analisis y dise\u00F1o de archivos\\clinicavitaliapi\\clinicavitaliapi\\controllers\\pacientescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3B14A1F-432B-4E93-A62C-425C4BA233D1}|ClinicaVitaliAPI\\ClinicaVitaliAPI.csproj|solutionrelative:clinicavitaliapi\\controllers\\pacientescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3B14A1F-432B-4E93-A62C-425C4BA233D1}|ClinicaVitaliAPI\\ClinicaVitaliAPI.csproj|c:\\users\\dimas\\onedrive\\documentos\\analisis y dise\u00F1o de archivos\\clinicavitaliapi\\clinicavitaliapi\\controllers\\medicoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3B14A1F-432B-4E93-A62C-425C4BA233D1}|ClinicaVitaliAPI\\ClinicaVitaliAPI.csproj|solutionrelative:clinicavitaliapi\\controllers\\medicoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3B14A1F-432B-4E93-A62C-425C4BA233D1}|ClinicaVitaliAPI\\ClinicaVitaliAPI.csproj|c:\\users\\dimas\\onedrive\\documentos\\analisis y dise\u00F1o de archivos\\clinicavitaliapi\\clinicavitaliapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3B14A1F-432B-4E93-A62C-425C4BA233D1}|ClinicaVitaliAPI\\ClinicaVitaliAPI.csproj|solutionrelative:clinicavitaliapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3B14A1F-432B-4E93-A62C-425C4BA233D1}|ClinicaVitaliAPI\\ClinicaVitaliAPI.csproj|c:\\users\\dimas\\onedrive\\documentos\\analisis y dise\u00F1o de archivos\\clinicavitaliapi\\clinicavitaliapi\\data\\pacientes.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D3B14A1F-432B-4E93-A62C-425C4BA233D1}|ClinicaVitaliAPI\\ClinicaVitaliAPI.csproj|solutionrelative:clinicavitaliapi\\data\\pacientes.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3B14A1F-432B-4E93-A62C-425C4BA233D1}|ClinicaVitaliAPI\\ClinicaVitaliAPI.csproj|c:\\users\\dimas\\onedrive\\documentos\\analisis y dise\u00F1o de archivos\\clinicavitaliapi\\clinicavitaliapi\\data\\medicos.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D3B14A1F-432B-4E93-A62C-425C4BA233D1}|ClinicaVitaliAPI\\ClinicaVitaliAPI.csproj|solutionrelative:clinicavitaliapi\\data\\medicos.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3B14A1F-432B-4E93-A62C-425C4BA233D1}|ClinicaVitaliAPI\\ClinicaVitaliAPI.csproj|c:\\users\\dimas\\onedrive\\documentos\\analisis y dise\u00F1o de archivos\\clinicavitaliapi\\clinicavitaliapi\\data\\historiales.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D3B14A1F-432B-4E93-A62C-425C4BA233D1}|ClinicaVitaliAPI\\ClinicaVitaliAPI.csproj|solutionrelative:clinicavitaliapi\\data\\historiales.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3B14A1F-432B-4E93-A62C-425C4BA233D1}|ClinicaVitaliAPI\\ClinicaVitaliAPI.csproj|c:\\users\\dimas\\onedrive\\documentos\\analisis y dise\u00F1o de archivos\\clinicavitaliapi\\clinicavitaliapi\\data\\citas.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D3B14A1F-432B-4E93-A62C-425C4BA233D1}|ClinicaVitaliAPI\\ClinicaVitaliAPI.csproj|solutionrelative:clinicavitaliapi\\data\\citas.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3B14A1F-432B-4E93-A62C-425C4BA233D1}|ClinicaVitaliAPI\\ClinicaVitaliAPI.csproj|c:\\users\\dimas\\onedrive\\documentos\\analisis y dise\u00F1o de archivos\\clinicavitaliapi\\clinicavitaliapi\\services\\jsonstorageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3B14A1F-432B-4E93-A62C-425C4BA233D1}|ClinicaVitaliAPI\\ClinicaVitaliAPI.csproj|solutionrelative:clinicavitaliapi\\services\\jsonstorageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3B14A1F-432B-4E93-A62C-425C4BA233D1}|ClinicaVitaliAPI\\ClinicaVitaliAPI.csproj|c:\\users\\dimas\\onedrive\\documentos\\analisis y dise\u00F1o de archivos\\clinicavitaliapi\\clinicavitaliapi\\models\\paciente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3B14A1F-432B-4E93-A62C-425C4BA233D1}|ClinicaVitaliAPI\\ClinicaVitaliAPI.csproj|solutionrelative:clinicavitaliapi\\models\\paciente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3B14A1F-432B-4E93-A62C-425C4BA233D1}|ClinicaVitaliAPI\\ClinicaVitaliAPI.csproj|c:\\users\\dimas\\onedrive\\documentos\\analisis y dise\u00F1o de archivos\\clinicavitaliapi\\clinicavitaliapi\\models\\medico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3B14A1F-432B-4E93-A62C-425C4BA233D1}|ClinicaVitaliAPI\\ClinicaVitaliAPI.csproj|solutionrelative:clinicavitaliapi\\models\\medico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3B14A1F-432B-4E93-A62C-425C4BA233D1}|ClinicaVitaliAPI\\ClinicaVitaliAPI.csproj|c:\\users\\dimas\\onedrive\\documentos\\analisis y dise\u00F1o de archivos\\clinicavitaliapi\\clinicavitaliapi\\models\\historialclinico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3B14A1F-432B-4E93-A62C-425C4BA233D1}|ClinicaVitaliAPI\\ClinicaVitaliAPI.csproj|solutionrelative:clinicavitaliapi\\models\\historialclinico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3B14A1F-432B-4E93-A62C-425C4BA233D1}|ClinicaVitaliAPI\\ClinicaVitaliAPI.csproj|c:\\users\\dimas\\onedrive\\documentos\\analisis y dise\u00F1o de archivos\\clinicavitaliapi\\clinicavitaliapi\\models\\cita.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3B14A1F-432B-4E93-A62C-425C4BA233D1}|ClinicaVitaliAPI\\ClinicaVitaliAPI.csproj|solutionrelative:clinicavitaliapi\\models\\cita.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3B14A1F-432B-4E93-A62C-425C4BA233D1}|ClinicaVitaliAPI\\ClinicaVitaliAPI.csproj|c:\\users\\dimas\\onedrive\\documentos\\analisis y dise\u00F1o de archivos\\clinicavitaliapi\\clinicavitaliapi\\helpers\\basicauthhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3B14A1F-432B-4E93-A62C-425C4BA233D1}|ClinicaVitaliAPI\\ClinicaVitaliAPI.csproj|solutionrelative:clinicavitaliapi\\helpers\\basicauthhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3B14A1F-432B-4E93-A62C-425C4BA233D1}|ClinicaVitaliAPI\\ClinicaVitaliAPI.csproj|c:\\users\\dimas\\onedrive\\documentos\\analisis y dise\u00F1o de archivos\\clinicavitaliapi\\clinicavitaliapi\\clinicavitaliapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D3B14A1F-432B-4E93-A62C-425C4BA233D1}|ClinicaVitaliAPI\\ClinicaVitaliAPI.csproj|solutionrelative:clinicavitaliapi\\clinicavitaliapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3B14A1F-432B-4E93-A62C-425C4BA233D1}|ClinicaVitaliAPI\\ClinicaVitaliAPI.csproj|c:\\users\\dimas\\onedrive\\documentos\\analisis y dise\u00F1o de archivos\\clinicavitaliapi\\clinicavitaliapi\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3B14A1F-432B-4E93-A62C-425C4BA233D1}|ClinicaVitaliAPI\\ClinicaVitaliAPI.csproj|solutionrelative:clinicavitaliapi\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3B14A1F-432B-4E93-A62C-425C4BA233D1}|ClinicaVitaliAPI\\ClinicaVitaliAPI.csproj|c:\\users\\dimas\\onedrive\\documentos\\analisis y dise\u00F1o de archivos\\clinicavitaliapi\\clinicavitaliapi\\controllers\\historialcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3B14A1F-432B-4E93-A62C-425C4BA233D1}|ClinicaVitaliAPI\\ClinicaVitaliAPI.csproj|solutionrelative:clinicavitaliapi\\controllers\\historialcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3B14A1F-432B-4E93-A62C-425C4BA233D1}|ClinicaVitaliAPI\\ClinicaVitaliAPI.csproj|c:\\users\\dimas\\onedrive\\documentos\\analisis y dise\u00F1o de archivos\\clinicavitaliapi\\clinicavitaliapi\\controllers\\citascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3B14A1F-432B-4E93-A62C-425C4BA233D1}|ClinicaVitaliAPI\\ClinicaVitaliAPI.csproj|solutionrelative:clinicavitaliapi\\controllers\\citascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\DIMAS\\OneDrive\\Documentos\\analisis y dise\u00F1o de archivos\\ClinicaVitaliAPI\\ClinicaVitaliAPI\\Program.cs",
+              "RelativeDocumentMoniker": "ClinicaVitaliAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\DIMAS\\OneDrive\\Documentos\\analisis y dise\u00F1o de archivos\\ClinicaVitaliAPI\\ClinicaVitaliAPI\\Program.cs",
+              "RelativeToolTip": "ClinicaVitaliAPI\\Program.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAiwCUAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T19:11:38.825Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "BasicAuthHandler.cs",
+              "DocumentMoniker": "C:\\Users\\DIMAS\\OneDrive\\Documentos\\analisis y dise\u00F1o de archivos\\ClinicaVitaliAPI\\ClinicaVitaliAPI\\Helpers\\BasicAuthHandler.cs",
+              "RelativeDocumentMoniker": "ClinicaVitaliAPI\\Helpers\\BasicAuthHandler.cs",
+              "ToolTip": "C:\\Users\\DIMAS\\OneDrive\\Documentos\\analisis y dise\u00F1o de archivos\\ClinicaVitaliAPI\\ClinicaVitaliAPI\\Helpers\\BasicAuthHandler.cs",
+              "RelativeToolTip": "ClinicaVitaliAPI\\Helpers\\BasicAuthHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAGBvwBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T19:10:36.608Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "HistorialController.cs",
+              "DocumentMoniker": "C:\\Users\\DIMAS\\OneDrive\\Documentos\\analisis y dise\u00F1o de archivos\\ClinicaVitaliAPI\\ClinicaVitaliAPI\\Controllers\\HistorialController.cs",
+              "RelativeDocumentMoniker": "ClinicaVitaliAPI\\Controllers\\HistorialController.cs",
+              "ToolTip": "C:\\Users\\DIMAS\\OneDrive\\Documentos\\analisis y dise\u00F1o de archivos\\ClinicaVitaliAPI\\ClinicaVitaliAPI\\Controllers\\HistorialController.cs",
+              "RelativeToolTip": "ClinicaVitaliAPI\\Controllers\\HistorialController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T19:07:45.38Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CitasController.cs",
+              "DocumentMoniker": "C:\\Users\\DIMAS\\OneDrive\\Documentos\\analisis y dise\u00F1o de archivos\\ClinicaVitaliAPI\\ClinicaVitaliAPI\\Controllers\\CitasController.cs",
+              "RelativeDocumentMoniker": "ClinicaVitaliAPI\\Controllers\\CitasController.cs",
+              "ToolTip": "C:\\Users\\DIMAS\\OneDrive\\Documentos\\analisis y dise\u00F1o de archivos\\ClinicaVitaliAPI\\ClinicaVitaliAPI\\Controllers\\CitasController.cs",
+              "RelativeToolTip": "ClinicaVitaliAPI\\Controllers\\CitasController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T19:06:11.602Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MedicosController.cs",
+              "DocumentMoniker": "C:\\Users\\DIMAS\\OneDrive\\Documentos\\analisis y dise\u00F1o de archivos\\ClinicaVitaliAPI\\ClinicaVitaliAPI\\Controllers\\MedicosController.cs",
+              "RelativeDocumentMoniker": "ClinicaVitaliAPI\\Controllers\\MedicosController.cs",
+              "ToolTip": "C:\\Users\\DIMAS\\OneDrive\\Documentos\\analisis y dise\u00F1o de archivos\\ClinicaVitaliAPI\\ClinicaVitaliAPI\\Controllers\\MedicosController.cs",
+              "RelativeToolTip": "ClinicaVitaliAPI\\Controllers\\MedicosController.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAswEoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T19:04:42.342Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PacientesController.cs",
+              "DocumentMoniker": "C:\\Users\\DIMAS\\OneDrive\\Documentos\\analisis y dise\u00F1o de archivos\\ClinicaVitaliAPI\\ClinicaVitaliAPI\\Controllers\\PacientesController.cs",
+              "RelativeDocumentMoniker": "ClinicaVitaliAPI\\Controllers\\PacientesController.cs",
+              "ToolTip": "C:\\Users\\DIMAS\\OneDrive\\Documentos\\analisis y dise\u00F1o de archivos\\ClinicaVitaliAPI\\ClinicaVitaliAPI\\Controllers\\PacientesController.cs",
+              "RelativeToolTip": "ClinicaVitaliAPI\\Controllers\\PacientesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T19:00:13.875Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "JsonStorageService.cs",
+              "DocumentMoniker": "C:\\Users\\DIMAS\\OneDrive\\Documentos\\analisis y dise\u00F1o de archivos\\ClinicaVitaliAPI\\ClinicaVitaliAPI\\Services\\JsonStorageService.cs",
+              "RelativeDocumentMoniker": "ClinicaVitaliAPI\\Services\\JsonStorageService.cs",
+              "ToolTip": "C:\\Users\\DIMAS\\OneDrive\\Documentos\\analisis y dise\u00F1o de archivos\\ClinicaVitaliAPI\\ClinicaVitaliAPI\\Services\\JsonStorageService.cs",
+              "RelativeToolTip": "ClinicaVitaliAPI\\Services\\JsonStorageService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T18:51:45.958Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "HistorialClinico.cs",
+              "DocumentMoniker": "C:\\Users\\DIMAS\\OneDrive\\Documentos\\analisis y dise\u00F1o de archivos\\ClinicaVitaliAPI\\ClinicaVitaliAPI\\Models\\HistorialClinico.cs",
+              "RelativeDocumentMoniker": "ClinicaVitaliAPI\\Models\\HistorialClinico.cs",
+              "ToolTip": "C:\\Users\\DIMAS\\OneDrive\\Documentos\\analisis y dise\u00F1o de archivos\\ClinicaVitaliAPI\\ClinicaVitaliAPI\\Models\\HistorialClinico.cs",
+              "RelativeToolTip": "ClinicaVitaliAPI\\Models\\HistorialClinico.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T18:49:43.318Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Cita.cs",
+              "DocumentMoniker": "C:\\Users\\DIMAS\\OneDrive\\Documentos\\analisis y dise\u00F1o de archivos\\ClinicaVitaliAPI\\ClinicaVitaliAPI\\Models\\Cita.cs",
+              "RelativeDocumentMoniker": "ClinicaVitaliAPI\\Models\\Cita.cs",
+              "ToolTip": "C:\\Users\\DIMAS\\OneDrive\\Documentos\\analisis y dise\u00F1o de archivos\\ClinicaVitaliAPI\\ClinicaVitaliAPI\\Models\\Cita.cs",
+              "RelativeToolTip": "ClinicaVitaliAPI\\Models\\Cita.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T18:48:38.633Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Medico.cs",
+              "DocumentMoniker": "C:\\Users\\DIMAS\\OneDrive\\Documentos\\analisis y dise\u00F1o de archivos\\ClinicaVitaliAPI\\ClinicaVitaliAPI\\Models\\Medico.cs",
+              "RelativeDocumentMoniker": "ClinicaVitaliAPI\\Models\\Medico.cs",
+              "ToolTip": "C:\\Users\\DIMAS\\OneDrive\\Documentos\\analisis y dise\u00F1o de archivos\\ClinicaVitaliAPI\\ClinicaVitaliAPI\\Models\\Medico.cs",
+              "RelativeToolTip": "ClinicaVitaliAPI\\Models\\Medico.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T18:48:00.702Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Paciente.cs",
+              "DocumentMoniker": "C:\\Users\\DIMAS\\OneDrive\\Documentos\\analisis y dise\u00F1o de archivos\\ClinicaVitaliAPI\\ClinicaVitaliAPI\\Models\\Paciente.cs",
+              "RelativeDocumentMoniker": "ClinicaVitaliAPI\\Models\\Paciente.cs",
+              "ToolTip": "C:\\Users\\DIMAS\\OneDrive\\Documentos\\analisis y dise\u00F1o de archivos\\ClinicaVitaliAPI\\ClinicaVitaliAPI\\Models\\Paciente.cs",
+              "RelativeToolTip": "ClinicaVitaliAPI\\Models\\Paciente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T18:44:49.531Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "historiales.json",
+              "DocumentMoniker": "C:\\Users\\DIMAS\\OneDrive\\Documentos\\analisis y dise\u00F1o de archivos\\ClinicaVitaliAPI\\ClinicaVitaliAPI\\Data\\historiales.json",
+              "RelativeDocumentMoniker": "ClinicaVitaliAPI\\Data\\historiales.json",
+              "ToolTip": "C:\\Users\\DIMAS\\OneDrive\\Documentos\\analisis y dise\u00F1o de archivos\\ClinicaVitaliAPI\\ClinicaVitaliAPI\\Data\\historiales.json",
+              "RelativeToolTip": "ClinicaVitaliAPI\\Data\\historiales.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-09T18:43:35.289Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "citas.json",
+              "DocumentMoniker": "C:\\Users\\DIMAS\\OneDrive\\Documentos\\analisis y dise\u00F1o de archivos\\ClinicaVitaliAPI\\ClinicaVitaliAPI\\Data\\citas.json",
+              "RelativeDocumentMoniker": "ClinicaVitaliAPI\\Data\\citas.json",
+              "ToolTip": "C:\\Users\\DIMAS\\OneDrive\\Documentos\\analisis y dise\u00F1o de archivos\\ClinicaVitaliAPI\\ClinicaVitaliAPI\\Data\\citas.json",
+              "RelativeToolTip": "ClinicaVitaliAPI\\Data\\citas.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-09T18:42:50.58Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "medicos.json",
+              "DocumentMoniker": "C:\\Users\\DIMAS\\OneDrive\\Documentos\\analisis y dise\u00F1o de archivos\\ClinicaVitaliAPI\\ClinicaVitaliAPI\\Data\\medicos.json",
+              "RelativeDocumentMoniker": "ClinicaVitaliAPI\\Data\\medicos.json",
+              "ToolTip": "C:\\Users\\DIMAS\\OneDrive\\Documentos\\analisis y dise\u00F1o de archivos\\ClinicaVitaliAPI\\ClinicaVitaliAPI\\Data\\medicos.json",
+              "RelativeToolTip": "ClinicaVitaliAPI\\Data\\medicos.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-09T18:42:14.958Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "pacientes.json",
+              "DocumentMoniker": "C:\\Users\\DIMAS\\OneDrive\\Documentos\\analisis y dise\u00F1o de archivos\\ClinicaVitaliAPI\\ClinicaVitaliAPI\\Data\\pacientes.json",
+              "RelativeDocumentMoniker": "ClinicaVitaliAPI\\Data\\pacientes.json",
+              "ToolTip": "C:\\Users\\DIMAS\\OneDrive\\Documentos\\analisis y dise\u00F1o de archivos\\ClinicaVitaliAPI\\ClinicaVitaliAPI\\Data\\pacientes.json",
+              "RelativeToolTip": "ClinicaVitaliAPI\\Data\\pacientes.json",
+              "ViewState": "AgIAABkAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-09T18:41:35.493Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ClinicaVitaliAPI.csproj",
+              "DocumentMoniker": "C:\\Users\\DIMAS\\OneDrive\\Documentos\\analisis y dise\u00F1o de archivos\\ClinicaVitaliAPI\\ClinicaVitaliAPI\\ClinicaVitaliAPI.csproj",
+              "RelativeDocumentMoniker": "ClinicaVitaliAPI\\ClinicaVitaliAPI.csproj",
+              "ToolTip": "C:\\Users\\DIMAS\\OneDrive\\Documentos\\analisis y dise\u00F1o de archivos\\ClinicaVitaliAPI\\ClinicaVitaliAPI\\ClinicaVitaliAPI.csproj",
+              "RelativeToolTip": "ClinicaVitaliAPI\\ClinicaVitaliAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-09T18:38:09.165Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "C:\\Users\\DIMAS\\OneDrive\\Documentos\\analisis y dise\u00F1o de archivos\\ClinicaVitaliAPI\\ClinicaVitaliAPI\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "ClinicaVitaliAPI\\WeatherForecast.cs",
+              "ToolTip": "C:\\Users\\DIMAS\\OneDrive\\Documentos\\analisis y dise\u00F1o de archivos\\ClinicaVitaliAPI\\ClinicaVitaliAPI\\WeatherForecast.cs",
+              "RelativeToolTip": "ClinicaVitaliAPI\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T18:38:53.6Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

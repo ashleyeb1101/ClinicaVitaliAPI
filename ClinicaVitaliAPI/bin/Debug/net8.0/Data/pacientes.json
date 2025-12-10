@@ -1,0 +1,26 @@
+[
+  {
+    "Id": "e79b8eac-8a21-409c-8e59-31a1032c71ee",
+    "Nombre": "Ashley Elizondo",
+    "Cedula": "1-234-567",
+    "FechaNacimiento": "2005-03-20T00:00:00",
+    "Genero": "Femenino",
+    "Direccion": "San Jos\u00E9",
+    "Telefono": "88888888",
+    "Correo": "ashley@example.com",
+    "EstadoClinico": "Estable",
+    "FechaRegistro": "2025-12-09T14:21:14.2472381-06:00"
+  },
+  {
+    "Id": "string",
+    "Nombre": "string",
+    "Cedula": "string",
+    "FechaNacimiento": "2025-12-09T20:29:56.912Z",
+    "Genero": "string",
+    "Direccion": "string",
+    "Telefono": "string",
+    "Correo": "asheb11@gmail.com",
+    "EstadoClinico": "string",
+    "FechaRegistro": "2025-12-09T20:29:56.912Z"
+  }
+]

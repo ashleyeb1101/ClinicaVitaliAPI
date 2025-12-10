@@ -1,0 +1,11 @@
+[
+  {
+    "Id": "72b26418-1e81-4deb-99f8-bd3565025c47",
+    "IdPaciente": "e79b8eac-8a21-409c-8e59-31a1032c71ee",
+    "Fecha": "2025-12-10T15:48:56.161Z",
+    "Diagnostico": "Alergia",
+    "Tratamiento": "Antihistam\u00EDnicos",
+    "Observaciones": "Mejora r\u00E1pida",
+    "MedicoEncargado": "Dr. Carlos Solano"
+  }
+]
